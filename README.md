@@ -188,7 +188,7 @@ Sıfırdan saf PHP ile yazılmış şiir ve müzik paylaşım platformu.
 - 🎓 BTK Akademi — **Siber Güvenliğe Giriş**
 - 🎓 Anthropic Academy — **Claude 101**
 - 🎓 Genesys — **Genesys Cloud**
-- 🎓 RootSIM Academy — ** RS0 · Digital Foundations**
+- 🎓 RootSIM Academy — **RS0 · Digital Foundations**
 
 </td>
 </tr>
