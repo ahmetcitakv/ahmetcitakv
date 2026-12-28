@@ -28,7 +28,7 @@
 isim:     Ahmet
 okul:     İstanbul Aydın Üniversitesi
 bolum:    Siber Güvenlik (Ön Lisans)
-staj:     CCR Group — Genesys Cloud & API
+staj:     Tekno Park YTÜ CCR Group — Genesys Cloud & API
 odak:
   - Güvenlikte yapay zekâ kullanımı (öğreniyorum)
   - Saldırı tespiti
